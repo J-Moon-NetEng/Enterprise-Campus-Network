@@ -1,5 +1,12 @@
 # High-Availability Enterprise Campus Architecture
 
+* **Console / VTY Password:** `cisco`
+* 
+* **Enable Password:** `cisco`
+* 
+* **Firewall DOES NOT have a password. Simply press enter
+
+
 ## Project Overview
 This project is a deployment of a secure, multi-tier enterprise campus network using Cisco infrastructure. The objective of this lab was to implement end-to-end routing, Layer 2/3 gateway redundancy, and secure perimeter zone segmentation based on industry-standard architectural blueprints.
 
@@ -18,11 +25,6 @@ This project is a deployment of a secure, multi-tier enterprise campus network u
 ## Network Topology
 <img width="766" height="731" alt="Screenshot 2026-06-23 160259" src="https://github.com/user-attachments/assets/e0554b3f-c32d-4316-bc26-fbb174002c5d" />
 <img width="2491" height="1733" alt="Lab" src="https://github.com/user-attachments/assets/13f4d623-3dd2-4402-9bbe-c1c3f37cd398" />
-
-* **Console / VTY Password:** `cisco` 
-* **Enable Password:** `cisco`
-*****Firewall DOES NOT have a password. Simply press enter. 
-
 
 ## System Verification & Outputs
 
